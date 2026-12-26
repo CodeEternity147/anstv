@@ -193,12 +193,6 @@ textarea:focus-visible {
   transform: translateY(-2px);
 }
 
-.button:disabled {
-  cursor: not-allowed;
-  opacity: 0.72;
-  transform: none;
-}
-
 .button-indigo {
   color: #fff;
   background: var(--indigo);
@@ -208,12 +202,6 @@ textarea:focus-visible {
 .button-indigo:hover {
   background: #4338ca;
   box-shadow: 0 14px 28px rgba(79, 70, 229, 0.32);
-}
-
-.button-indigo:disabled,
-.button-indigo:disabled:hover {
-  background: var(--indigo);
-  box-shadow: none;
 }
 
 .nav-cta {

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { Icon } from "@/components/icons";
+import { ResumeCta } from "@/components/resume-cta";
 
 const navigation = [
   ["Home", "#home"],
@@ -67,14 +67,7 @@ export function SiteHeader() {
               {label}
             </a>
           ))}
-          <button
-            className="button button-indigo nav-cta"
-            disabled
-            title="Resume submission is not enabled yet."
-            type="button"
-          >
-            Submit Your Resume <Icon className="size-4" name="arrow" />
-          </button>
+          <ResumeCta className="nav-cta" onClick={closeMenu} />
         </nav>
       </div>
     </header>

@@ -3,6 +3,7 @@ import { ContactForm } from "@/components/contact-form";
 import { Icon } from "@/components/icons";
 import { HeroHub } from "@/components/hero-hub";
 import { Reveal } from "@/components/reveal";
+import { ResumeCta } from "@/components/resume-cta";
 import { SiteHeader } from "@/components/site-header";
 
 const verticals = [
@@ -305,14 +306,7 @@ export default function HomePage() {
               ))}
             </div>
             <div className="resume-cta-row">
-              <button
-                className="button button-indigo resume-cta"
-                disabled
-                title="Resume submission is not enabled yet."
-                type="button"
-              >
-                Submit Your Resume <Icon className="size-4" name="arrow" />
-              </button>
+              <ResumeCta className="resume-cta" />
             </div>
           </div>
         </section>
